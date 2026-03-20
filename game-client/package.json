@@ -1,0 +1,33 @@
+{
+  "name": "@battlequest/game-client",
+  "version": "1.0.0",
+  "description": "Unity WebGL Game Client for BattleQuest",
+  "scripts": {
+    "dev": "npm run build && npm run serve",
+    "build": "unity-editor --project-path . --build-target WebGL --log-file -",
+    "serve": "http-server Build/WebGL -c-1 --cors",
+    "test": "jest",
+    "lint": "eslint Assets/Scripts/**/*.js",
+    "format": "prettier --write Assets/Scripts/**/*.js"
+  },
+  "dependencies": {
+    "@stellar-stellar-sdk/stellar-sdk": "^12.0.0",
+    "stellar-wallets-kit": "^1.0.0",
+    "axios": "^1.6.0",
+    "socket.io-client": "^4.7.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "jest": "^29.7.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "unity": {
+    "version": "2023.2.0f1",
+    "platform": "WebGL"
+  }
+}
